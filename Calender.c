@@ -1,7 +1,7 @@
 
 // A C++ Program to Implement a Calendar
 // of an year
-#include<stdio.h>
+#include<stdc++.h>
 
 using namespace std;
 
