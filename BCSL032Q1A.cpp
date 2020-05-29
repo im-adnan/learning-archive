@@ -15,3 +15,4 @@ int main()
     cout<<"Average marks of 10 student in C++ ; "<<avg;
     return 0;
 }
+
