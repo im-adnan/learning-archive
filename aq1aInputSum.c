@@ -9,6 +9,6 @@
  // calculating sum
  sum = num1 + num2;
 
- printf("%d",sum);
+ printf("%d+%d=%d",num2,num1,sum);
  return 0;
   }

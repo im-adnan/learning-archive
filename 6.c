@@ -12,7 +12,7 @@ int main()
 	printf("%d is a perfect number",i);
 
 	else
-	printf("%d is not a perfect number",i);
+	printf("%d is not a perfect number\n"i);
 
 }
 
