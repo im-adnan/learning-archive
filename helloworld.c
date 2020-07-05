@@ -2,6 +2,6 @@
 
 int main()
 {
-printf("Hello World");
+printf("\nHello World\n\n");
 return 0;
 }

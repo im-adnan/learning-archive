@@ -11,6 +11,6 @@
  // calculating modulus
  remainder = dividend % divisor;
 
- printf("%d",remainder);
+ printf("%d\n",remainder);
  return 0;
   }
