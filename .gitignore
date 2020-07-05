@@ -1,7 +1,4 @@
-*.exe
-*.o
-BCSL032Q1B
-BCSL032Q2A
-S1Q2F
-BCSL032Q2A
-BCSL032Q2A
+*
+!*.*
+!*
+!.gitignore
