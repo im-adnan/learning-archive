@@ -1,7 +1,4 @@
 *
 !*.*
-*.txt
-*.dat
-*.exe
-*.o
-!*/
+!*
+!.gitignore
