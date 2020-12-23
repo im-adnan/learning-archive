@@ -25,7 +25,7 @@ int main(){
 
     // There is no operator to perform exponentiation in C
     printf("The value of 4 ^ 5 is %d\n", 4^5); // -> Will not produce 4 to the power 5
-    printf("The value of 4 to the power 5 is %f\n", pow(2, 5)); 
+    printf("The value of 4 to the power 5 is %f\n", pow(4, 5)); 
 
 
     printf("The value of 6 + 5 is %d\n", 6 + 5);
@@ -33,7 +33,7 @@ int main(){
     printf("The value of 6.1 + 5.6 is %f\n", 6.1 + 5.6);
     printf("The value of 5/2 is %d\n", 5/2);
     printf("The value of 3.0/9 is %f\n", 3.0 / 9);
-
-    return 0;
     
+    return 0;
+
 }
