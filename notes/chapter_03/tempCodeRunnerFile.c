@@ -1,0 +1,1 @@
+printf("Your total percentage is %d and you are pass\n", total);
