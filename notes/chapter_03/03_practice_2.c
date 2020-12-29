@@ -12,10 +12,12 @@ int main(){
     printf("Enter Maths Marks\n");
     scanf("%d", &maths);
     total = (physics + maths + chemistry)/3;
-    if((total<40) || physics<33 || maths<33 || chemistry<33){
+    if((total<40) || physics<33 || maths<33 || chemistry<33)
+    {
         printf("Your total percentage is %d and you are fail\n", total);
     }
-    else{
+    else
+    {
         printf("Your total percentage is %d and you are pass\n", total);
     }
     return 0;
