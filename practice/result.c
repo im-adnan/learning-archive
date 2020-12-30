@@ -4,11 +4,11 @@ int main()
 {
     int english, math, science;
     int percentage, total;
-        printf("What are you marks in English?\n");
+        printf("\nWhat are you marks in English?\n");
         scanf("%d", &english);
-        printf("What are you marks in Math?\n");
+        printf("\nWhat are you marks in Math?\n");
         scanf("%d", &math);
-        printf("What are you marks in Science?\n");
+        printf("\nWhat are you marks in Science?\n");
         scanf("%d", &science);
     total= (english + math + science);
     percentage= total/3;
