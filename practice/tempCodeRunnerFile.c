@@ -1,1 +1,0 @@
-english, math, science
