@@ -1,0 +1,9 @@
+*
+!*.*
+!*/*.*
+!.gitignore
+.out
+.cfg
+/share
+/lib
+/lib64
