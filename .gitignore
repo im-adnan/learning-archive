@@ -2,8 +2,8 @@
 !*.*
 !*/*.*
 !.gitignore
-.out
-.cfg
-/share
-/lib
-/lib64
+*.out
+*.cfg
+*/share
+*/lib
+*/lib64
