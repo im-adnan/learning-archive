@@ -1,5 +1,5 @@
 #include<stdio.h>
-#include<conio.h>
+
 int num[10], rear=0,front=0;
 add()
 {

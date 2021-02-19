@@ -1,24 +1,37 @@
 #include <stdio.h>
-#include <string.h>
+#include <stdlib.h>
+struct list
+{
+    char ch;
+    struct list *next;
+} *top = NULL;
+int push(char s)
+{
+    struct list *t;
+    t = (struct list *)malloc(sizeof(struct list));
+    t->ch = s;
+    t->next = top;
+    top = t;
+}
+int display()
+{
+    struct list *tmp;
+    tmp = top;
+    while (tmp != NULL)
+    {
+        printf("%c", tmp->ch);
+        tmp = tmp->next;
+    }
+}
 int main()
 {
-    char a[4][25], temp[25];
-    int i, j;
-    printf("Enter the names\n");
-    for (i = 0; i < 4; i++)
-        gets(a[i]);
-    for (i = 0; i < 3; i++)
-        for (j = i + 1; j < 4; j++)
-        {
-            if (strcmp(a[i], a[j]) > 0)
-            {
-                strcpy(temp, a[i]);
-                strcpy(a[i], a[j]);
-                strcpy(a[j], temp);
-            }
-        }
-    printf("Sorted strings are \n");
-    for (i = 0; i < 4; i++)
-        puts(a[i]);
-    return 0;
+    char c;
+    printf("Enter a string:\n");
+    while (c != '\n')
+    {
+        c = getchar();
+        push(c);
+    }
+    printf("Reversed string is: ");
+    display();
 }

@@ -5,9 +5,9 @@ int main()
 {
   char s[30], t[20];
   char *found;
-  puts("Enter the first string: ");
+  puts("Enter the first string(Paragraph): ");
   gets(s);
-  puts("Enter the string to be searched: ");
+  puts("Enter the string(Keyword) to be searched: ");
   gets(t);
   found=strstr(s,t);
   if(found)
