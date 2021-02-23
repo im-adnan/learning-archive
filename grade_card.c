@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <iostream>
 #define SIZE 50
 int main()
 {
