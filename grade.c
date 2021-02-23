@@ -4,10 +4,8 @@ int main()
 {
    int marks;
    /*C Program to Find Grade of a Student Using Switch Case*/
-   
    printf("\n-----------------------------------");
    printf("\nEnter The Marks Between 0 To 100:");
-   
    printf("\nEnter The Mark: ");
    scanf("%d", &marks);
    
@@ -50,6 +48,5 @@ int main()
            printf("\n You Grade is: F or Fail\n");
    }
  }
-
    return 0;
 }
