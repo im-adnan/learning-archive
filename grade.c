@@ -2,6 +2,7 @@
 
 int main()
 {
+   system("clear");
    int marks;
    /*C Program to Find Grade of a Student Using Switch Case*/
    printf("\n-----------------------------------");
