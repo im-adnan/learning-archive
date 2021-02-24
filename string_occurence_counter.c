@@ -7,6 +7,7 @@ struct paragraph
 } p[50];
 int main()
 {
+    system("clear");
     int i = 0, j = 0, k = 0, flag = 0;
     char w[15], ch = 0;
     strcpy(w, " ");
