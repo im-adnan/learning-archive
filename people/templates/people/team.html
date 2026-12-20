@@ -1,0 +1,268 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Einsiprell</title>
+  <meta content="" name="descriptison">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="{% static 'assets/favicon.jpg' %}" rel="icon">
+  <link href="{% static 'assets/img/apple-touch-icon.png' %}" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="{% static 'assets/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/icofont/icofont.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/boxicons/css/boxicons.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/remixicon/remixicon.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/owl.carousel/assets/owl.carousel.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/animate.css/animate.min.css' %}" rel="stylesheet">
+  <link href="{% static 'assets/vendor/aos/aos.css' %}" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="{% static 'assets/css/style.css' %}" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Mentor - v2.1.0
+  * Template URL: https://bootstrapmade.com/mentor-free-education-bootstrap-theme/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center">
+
+      <h1 class="logo mr-auto"><a href="{% url 'index' %}">Einsiprell</a></h1>
+      <!-- Uncomment below if you prefer to use an image logo -->
+<a href="{% url 'index' %}" class="logo mr-auto"><img src="{% static 'assets/img/logo.png' %}" alt="" class="img-fluid"></a>
+
+      <nav class="nav-menu d-none d-lg-block">
+        <ul>
+          <li><a href="{% url 'index' %}">Home</a></li>
+          <li class="active"><a href="{% url 'team' %}">Our Team</a></li>
+          <li class="drop-down"><a>Courses</a>
+            <ul>
+              <li><a href="{% url 'Business' %}">Business English</a></li>
+              <li><a href="{% url 'Kids' %}">English for Kids</a></li>
+              <li><a href="{% url 'Corporate' %}">Corporate training</a></li>
+            </ul>
+          </li>
+          <li><a href="{% url 'contact' %}">Contact</a></li>
+
+        </ul>
+      </nav><!-- .nav-menu -->
+
+
+    </div>
+  </header><!-- End Header -->
+
+
+  <main id="main">
+    <!-- ======= Trainers Section ======= -->
+    <section id="trainers" class="trainers">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+         <br>
+          <br>
+          <h2>People</h2>
+          <p>our team</p>
+        </div>
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/farhana.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Ms Farhana</h4>
+                <span>Instructor</span>
+                <p>
+                  8yrs experience as Communication trainer with Sutherland Global Services | 7yrs experience as Cambridge Assessment training with Velammal Edu Network 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/anjali.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Anjali Varhade</h4>
+                <span>Instructor</span>
+                <p>
+                  Language Trainer | Indian Institute of Foreign Language
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/ayesha.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Ayesha Tasneem</h4>
+                <span>Instructor</span>
+                <p>
+                  Student Counselor | Psychologist (NIMHANS, Bangalore) | Assistant Coordinator | Centre for well being 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/nikith.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Nikith Kumar</h4>
+                <span>Instructor</span>
+                <p>
+                  2yrs experience as a commutative English trainer 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/diksha.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Ms Diksha</h4>
+                <span>Instructor</span>
+                <p>
+                  TOEFL Trainer | Kids expert
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/rajesh.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Ms Diksha</h4>
+                <span>Instructor</span>
+                <p>
+                  15+ years in corporate as HR | Soft skills Trainer 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/kriti.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Kriti</h4>
+                <span>Instructor</span>
+                <p>
+                  Spanish & English Language Trainer 
+                </p>
+              </div>
+            </div>
+          </div>
+
+        <div class="row" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/priyanka.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Priyanka Thripati</h4>
+                <span>HR</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/nikita.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Nitika Jaiswal</h4>
+                <span>Admission Coordinator</span>
+              </div>
+            </div>
+          </div>
+    
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/resham.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Ms Resham</h4>
+                <span>Academics Coordinator</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="{% static 'assets/img/shania.jpg' %}" width="300" />
+              <div class="member-content">
+                <h4>Shania Rego</h4>
+                <span>Coordinator to Director</span>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+
+      </div>
+    </section><!-- End Trainers Section -->
+
+  </main><!-- End #main -->
+
+ <!-- ======= Footer ======= -->
+  <footer id="footer">
+
+    <div class="container d-md-flex py-4">
+
+      <div class="mr-md-auto text-center text-md-left">
+        <div class="copyright">
+          &copy; Copyright <strong><span>Sir Syed Academy</span></strong>. All Rights Reserved
+        </div>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/mentor-free-education-bootstrap-theme/ -->
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        </div>
+      </div>
+      <div class="social-links text-center text-md-right pt-3 pt-md-0">
+        <a href="https://m.facebook.com/Sir-Syed-Academy-100845991614354/?ref=m_notif&notif_t=page_user_activity" class="facebook"><i class="bx bxl-facebook"></i></a>
+        <a href="https://www.instagram.com/sirsyedacademy001/" class="instagram"><i class="bx bxl-instagram"></i></a>
+        <a href="https://wa.me/918791825303" class="whatsapp"><i class="bx bxl-whatsapp"></i></a>
+        <a href="https://www.linkedin.com/company/einspirell" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+      </div>
+    </div>
+  </footer><!-- End Footer -->
+
+  <a href="#" class="back-to-top"><i class="bx bx-up-arrow-alt"></i></a>
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="{% static 'assets/vendor/jquery/jquery.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/jquery.easing/jquery.easing.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/php-email-form/validate.js' %}"></script>
+  <script src="{% static 'assets/vendor/waypoints/jquery.waypoints.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/counterup/counterup.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/owl.carousel/owl.carousel.min.js' %}"></script>
+  <script src="{% static 'assets/vendor/aos/aos.js' %}"></script>
+
+  <!-- Template Main JS File -->
+  <script src="{% static 'assets/js/main.js' %}"></script>
+
+</body>
+
+</html>
